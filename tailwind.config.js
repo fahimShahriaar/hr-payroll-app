@@ -55,5 +55,21 @@ export default {
       }
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addUtilities, theme }) {
+      const newUtilities = {
+        '.text-gradient-primary': {
+          background: `linear-gradient(to right, ${theme('colors.primary.600')}, ${theme('colors.primary.500')})`,
+          '-webkit-background-clip': 'text',
+          '-webkit-text-fill-color': 'transparent',
+          'background-clip': 'text',
+          'color': 'transparent',
+        },
+        '.bg-gradient-primary': {
+          background: `linear-gradient(to right, ${theme('colors.primary.600')}, ${theme('colors.primary.500')})`,
+        },
+      }
+      addUtilities(newUtilities, ['responsive', 'hover'])
+    }
+  ],
 };

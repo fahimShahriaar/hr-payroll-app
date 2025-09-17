@@ -69,6 +69,21 @@ function App() {
     { number: "99.9%", label: "Compliance Rate", subtitle: "across all regions" }
   ];
 
+  const keyFeatures = [
+    {
+      icon: <Shield className="w-6 h-6 text-primary-600" />, label: "Global Compliance"
+    },
+    {
+      icon: <TrendingUp className="w-6 h-6 text-primary-600" />, label: "Fast Onboarding"
+    },
+    {
+      icon: <Clock className="w-6 h-6 text-primary-600" />, label: "24/7 Support"
+    },
+    {
+      icon: <UserCheck className="w-6 h-6 text-primary-600" />, label: "No Legal Entity Needed"
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-white">
       {/* Navigation */}
@@ -91,7 +106,7 @@ function App() {
             </div>
 
             <div className="hidden md:block">
-              <button className="bg-primary-600 text-white px-6 py-2 rounded-lg hover:bg-primary-700 transition-colors font-medium">
+              <button className="bg-gradient-primary text-white px-6 py-2 rounded-lg hover:opacity-90 transition-all font-medium">
                 Get Started
               </button>
             </div>
@@ -117,7 +132,8 @@ function App() {
               <a href="#" className="block px-3 py-2 text-neutral-700 hover:text-primary-600">About</a>
               <a href="#contact" className="block px-3 py-2 text-neutral-700 hover:text-primary-600">Contact</a>
               <div className="px-3 py-2">
-                <button className="w-full bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors font-medium">
+                {/* <button className="w-full bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors font-medium"> */}
+                <button className="w-full bg-gradient-primary text-white px-6 py-2 rounded-lg hover:opacity-90 transition-all font-medium">
                   Get Started
                 </button>
               </div>
@@ -127,25 +143,40 @@ function App() {
       </nav>
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-primary-50 to-secondary-50 min-h-screen flex flex-col justify-center relative">
+      <section className="bg-gradient-to-br from-primary-50 to-secondary-50 min-h-[95vh] flex flex-col justify-center relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-900 mb-6 leading-tight">
               Simplify Global HR &amp;
-              <span className="text-primary-600"> Remote Hiring</span>
+              <span className="text-gradient-primary"> Remote Hiring</span>
             </h1>
             <p className="text-xl sm:text-2xl text-neutral-600 mb-8 leading-relaxed">
               Power your global workforce with compliant HR solutions, seamless payroll processing,
               and rapid remote hiring across 150+ countries.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <button className="bg-primary-600 text-white px-8 py-4 rounded-lg hover:bg-primary-700 transition-colors font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
+              {/* bg-gradient-primary text-white px-6 py-2 rounded-lg hover:opacity-90 transition-all font-medium */}
+              {/* <button className="bg-primary-600 text-white px-8 py-4 rounded-lg hover:bg-primary-700 transition-colors font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200"> */}
+              <button className="bg-gradient-primary text-white px-8 py-4 rounded-lg hover:opacity-90 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
                 Start Hiring Globally
                 <ArrowRight className="w-5 h-5 ml-2 inline" />
               </button>
               <button className="border-2 border-neutral-300 text-neutral-700 px-8 py-4 rounded-lg hover:border-primary-600 hover:text-primary-600 transition-colors font-semibold text-lg">
                 Schedule Demo
               </button>
+            </div>
+
+            {/* Key Features Row */}
+            <div className="mt-10 flex flex-wrap justify-center gap-6">
+              {keyFeatures.map((feature, idx) => (
+                <div
+                  key={idx}
+                  className="flex items-center bg-white/80 rounded-xl shadow border border-neutral-100 px-5 py-3 gap-3 min-w-[180px] hover:shadow-md transition-all"
+                >
+                  {feature.icon}
+                  <span className="text-base font-medium text-neutral-800">{feature.label}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -215,7 +246,7 @@ function App() {
             {stats.map((stat, index) => (
               <div key={index} className="text-center group">
                 <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
-                  <div className="text-4xl sm:text-5xl font-bold text-primary-600 mb-2 group-hover:scale-110 transition-transform duration-300">
+                  <div className="text-4xl sm:text-5xl font-bold text-gradient-primary mb-2 group-hover:scale-110 transition-transform duration-300">
                     {stat.number}
                   </div>
                   <div className="text-xl font-semibold text-neutral-900 mb-1">{stat.label}</div>
@@ -308,7 +339,7 @@ function App() {
               <div className="text-center">
                 <button
                   type="submit"
-                  className="bg-primary-600 text-white px-8 py-4 rounded-lg hover:bg-primary-700 transition-colors font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 inline-flex items-center"
+                  className="bg-gradient-primary text-white px-8 py-4 rounded-lg hover:opacity-90 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 inline-flex items-center"
                 >
                   Send Message
                   <Send className="w-5 h-5 ml-2" />
@@ -320,21 +351,21 @@ function App() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary-600">
+      <section className="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-neutral-600 mb-6">
             Ready to Scale Your Global Team?
           </h2>
-          <p className="text-xl text-primary-100 mb-8 leading-relaxed">
+          <p className="text-xl text-neutral-600 mb-8 leading-relaxed">
             Join hundreds of companies that trust GlobalHR to manage their worldwide workforce.
             Start hiring, managing, and paying your global team in minutes, not months.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <button className="bg-white text-primary-600 px-8 py-4 rounded-lg hover:bg-neutral-50 transition-colors font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
+            <button className="bg-white text-primary-600 px-8 py-4 rounded-lg hover:bg-neutral-50 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
               Get Started Today
               <ArrowRight className="w-5 h-5 ml-2 inline" />
             </button>
-            <button className="border-2 border-white text-white px-8 py-4 rounded-lg hover:bg-white hover:text-primary-600 transition-colors font-semibold text-lg">
+            <button className="bg-white text-primary-600 px-8 py-4 rounded-lg hover:bg-neutral-50 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
               Schedule Consultation
             </button>
           </div>
