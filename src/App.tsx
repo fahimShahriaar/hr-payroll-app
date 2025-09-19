@@ -185,10 +185,10 @@ function App() {
       }`}>
       {/* Navigation */}
       <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrollY > 50
-          ? isDarkMode
-            ? 'bg-dark-100/95 backdrop-blur-lg border-b border-dark-400'
-            : 'bg-white/95 backdrop-blur-lg border-b border-warm-200 shadow-lg'
-          : 'bg-transparent'
+        ? isDarkMode
+          ? 'bg-dark-100/95 backdrop-blur-lg border-b border-dark-400'
+          : 'bg-white/95 backdrop-blur-lg border-b border-warm-200 shadow-lg'
+        : 'bg-transparent'
         }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
@@ -225,8 +225,8 @@ function App() {
               <button
                 onClick={() => setIsDarkMode(!isDarkMode)}
                 className={`p-2 rounded-lg transition-all duration-300 ${isDarkMode
-                    ? 'bg-dark-200 text-warm-400 hover:bg-dark-300'
-                    : 'bg-warm-100 text-warm-600 hover:bg-warm-200'
+                  ? 'bg-dark-200 text-warm-400 hover:bg-dark-300'
+                  : 'bg-warm-100 text-warm-600 hover:bg-warm-200'
                   }`}
               >
                 {isDarkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
@@ -242,8 +242,8 @@ function App() {
               <button
                 onClick={() => setIsDarkMode(!isDarkMode)}
                 className={`p-2 rounded-lg transition-all duration-300 ${isDarkMode
-                    ? 'bg-dark-200 text-warm-400 hover:bg-dark-300'
-                    : 'bg-warm-100 text-warm-600 hover:bg-warm-200'
+                  ? 'bg-dark-200 text-warm-400 hover:bg-dark-300'
+                  : 'bg-warm-100 text-warm-600 hover:bg-warm-200'
                   }`}
               >
                 {isDarkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
@@ -268,8 +268,8 @@ function App() {
               <a
                 href="#features"
                 className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${isDarkMode
-                    ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
-                    : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
+                  ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
+                  : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
                   }`}
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -278,8 +278,8 @@ function App() {
               <a
                 href="#services"
                 className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${isDarkMode
-                    ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
-                    : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
+                  ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
+                  : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
                   }`}
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -288,8 +288,8 @@ function App() {
               <a
                 href="#contact"
                 className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${isDarkMode
-                    ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
-                    : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
+                  ? 'text-dark-700 hover:text-primary-400 hover:bg-dark-200'
+                  : 'text-neutral-600 hover:text-primary-500 hover:bg-warm-50'
                   }`}
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -307,18 +307,18 @@ function App() {
 
       {/* Hero Section */}
       <section className={`relative min-h-screen flex items-center overflow-hidden transition-colors duration-300 ${isDarkMode
-          ? 'bg-gradient-to-br from-dark-50 via-dark-100 to-dark-200'
-          : 'bg-gradient-to-br from-warm-50 via-white to-primary-50'
+        ? 'bg-gradient-to-br from-dark-50 via-dark-100 to-dark-200'
+        : 'bg-gradient-to-br from-warm-50 via-white to-primary-50'
         }`}>
         {/* Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
           <div className={`absolute top-20 right-20 w-72 h-72 rounded-full opacity-30 filter blur-3xl animate-pulse ${isDarkMode
-              ? 'bg-gradient-to-r from-primary-600 to-secondary-600'
-              : 'bg-gradient-to-r from-primary-200 to-secondary-200'
+            ? 'bg-gradient-to-r from-primary-600 to-secondary-600'
+            : 'bg-gradient-to-r from-primary-200 to-secondary-200'
             }`} style={{ animationDuration: '4s' }}></div>
           <div className={`absolute bottom-20 left-20 w-96 h-96 rounded-full opacity-20 filter blur-3xl animate-pulse ${isDarkMode
-              ? 'bg-gradient-to-r from-secondary-600 to-accent-600'
-              : 'bg-gradient-to-r from-secondary-200 to-accent-200'
+            ? 'bg-gradient-to-r from-secondary-600 to-accent-600'
+            : 'bg-gradient-to-r from-secondary-200 to-accent-200'
             }`} style={{ animationDuration: '6s', animationDelay: '2s' }}></div>
         </div>
 
@@ -327,8 +327,8 @@ function App() {
             <div>
               {/* Announcement Badge */}
               <div className={`inline-flex items-center rounded-full px-6 py-2 mb-8 transition-colors duration-300 ${isDarkMode
-                  ? 'bg-gradient-to-r from-dark-200 to-dark-300 border border-dark-400'
-                  : 'bg-gradient-to-r from-warm-100 to-primary-100'
+                ? 'bg-gradient-to-r from-dark-200 to-dark-300 border border-dark-400'
+                : 'bg-gradient-to-r from-warm-100 to-primary-100'
                 }`}>
                 <Sparkles className={`w-5 h-5 mr-2 transition-colors duration-300 ${isDarkMode ? 'text-primary-400' : 'text-primary-500'
                   }`} />
@@ -359,8 +359,8 @@ function App() {
                   </span>
                 </button>
                 <button className={`group border-2 px-10 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:shadow-xl ${isDarkMode
-                    ? 'border-dark-400 text-white hover:bg-dark-200'
-                    : 'border-warm-300 text-neutral-700 hover:bg-warm-50'
+                  ? 'border-dark-400 text-white hover:bg-dark-200'
+                  : 'border-warm-300 text-neutral-700 hover:bg-warm-50'
                   }`}>
                   <span className="flex items-center justify-center">
                     Watch Demo
@@ -374,8 +374,8 @@ function App() {
                   <div
                     key={index}
                     className={`flex items-center rounded-lg px-4 py-2 transition-colors duration-300 ${isDarkMode
-                        ? 'bg-dark-200/50 border border-dark-400/30'
-                        : 'bg-white/70 border border-warm-200/50'
+                      ? 'bg-dark-200/50 border border-dark-400/30'
+                      : 'bg-white/70 border border-warm-200/50'
                       }`}
                   >
                     {feature.icon}
@@ -388,8 +388,8 @@ function App() {
 
             <div className="relative">
               <div className={`absolute inset-0 rounded-3xl transform rotate-6 transition-colors duration-300 ${isDarkMode
-                  ? 'bg-gradient-to-r from-primary-600 to-secondary-600'
-                  : 'bg-gradient-to-r from-primary-100 to-secondary-100'
+                ? 'bg-gradient-to-r from-primary-600 to-secondary-600'
+                : 'bg-gradient-to-r from-primary-100 to-secondary-100'
                 }`}></div>
               <div className={`relative rounded-3xl p-8 shadow-2xl transition-colors duration-300 ${isDarkMode ? 'bg-dark-200 border border-dark-400' : 'bg-white'
                 }`}>
@@ -449,14 +449,14 @@ function App() {
       <section id="features" className={`py-20 relative overflow-hidden transition-colors duration-300 ${isDarkMode ? 'bg-dark-100' : 'bg-white'
         }`}>
         <div className={`absolute inset-0 transition-colors duration-300 ${isDarkMode
-            ? 'bg-gradient-to-r from-dark-200/50 to-dark-300/50'
-            : 'bg-gradient-to-r from-warm-50/50 to-primary-50/50'
+          ? 'bg-gradient-to-r from-dark-200/50 to-dark-300/50'
+          : 'bg-gradient-to-r from-warm-50/50 to-primary-50/50'
           }`}></div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className={`inline-flex items-center rounded-full px-6 py-2 mb-6 transition-colors duration-300 ${isDarkMode
-                ? 'bg-gradient-to-r from-dark-200 to-dark-300 border border-dark-400'
-                : 'bg-gradient-to-r from-warm-100 to-primary-100'
+              ? 'bg-gradient-to-r from-dark-200 to-dark-300 border border-dark-400'
+              : 'bg-gradient-to-r from-warm-100 to-primary-100'
               }`}>
               <Sparkles className={`w-5 h-5 mr-2 transition-colors duration-300 ${isDarkMode ? 'text-primary-400' : 'text-primary-500'
                 }`} />
@@ -478,8 +478,8 @@ function App() {
               <div
                 key={index}
                 className={`group relative rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 border overflow-hidden ${isDarkMode
-                    ? 'bg-dark-200 border-dark-400 hover:bg-dark-300'
-                    : 'bg-white border-warm-200'
+                  ? 'bg-dark-200 border-dark-400 hover:bg-dark-300'
+                  : 'bg-white border-warm-200'
                   }`}
               >
                 <div className={`absolute inset-0 bg-gradient-to-br ${feature.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
@@ -505,8 +505,8 @@ function App() {
 
       {/* Services Section */}
       <section id="services" className={`py-20 transition-colors duration-300 ${isDarkMode
-          ? 'bg-gradient-to-br from-dark-200 to-dark-300'
-          : 'bg-gradient-to-br from-warm-50 to-primary-50'
+        ? 'bg-gradient-to-br from-dark-200 to-dark-300'
+        : 'bg-gradient-to-br from-warm-50 to-primary-50'
         }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -526,16 +526,16 @@ function App() {
               <div
                 key={index}
                 className={`group relative backdrop-blur-sm p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-6 border overflow-hidden ${isDarkMode
-                    ? 'bg-dark-200/80 border-dark-400/50 hover:bg-dark-300/80'
-                    : 'bg-white/80 border-white/50'
+                  ? 'bg-dark-200/80 border-dark-400/50 hover:bg-dark-300/80'
+                  : 'bg-white/80 border-white/50'
                   }`}
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-primary-400/5 via-secondary-400/5 to-accent-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
                 <div className="relative z-10 mb-6">
                   <div className={`w-20 h-20 rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-lg ${isDarkMode
-                      ? 'bg-gradient-to-br from-dark-400 to-dark-500'
-                      : 'bg-gradient-to-br from-warm-100 to-primary-100'
+                    ? 'bg-gradient-to-br from-dark-400 to-dark-500'
+                    : 'bg-gradient-to-br from-warm-100 to-primary-100'
                     }`}>
                     {service.icon}
                   </div>
@@ -585,14 +585,14 @@ function App() {
       <section className={`py-20 relative overflow-hidden transition-colors duration-300 ${isDarkMode ? 'bg-dark-100' : 'bg-white'
         }`}>
         <div className={`absolute inset-0 transition-colors duration-300 ${isDarkMode
-            ? 'bg-gradient-to-r from-dark-200/30 to-dark-300/30'
-            : 'bg-gradient-to-r from-warm-50/30 to-primary-50/30'
+          ? 'bg-gradient-to-r from-dark-200/30 to-dark-300/30'
+          : 'bg-gradient-to-r from-warm-50/30 to-primary-50/30'
           }`}></div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className={`inline-flex items-center rounded-full px-6 py-2 mb-6 transition-colors duration-300 ${isDarkMode
-                ? 'bg-gradient-to-r from-warm-800/50 to-accent-800/50 border border-warm-600/30'
-                : 'bg-gradient-to-r from-warm-100 to-accent-100'
+              ? 'bg-gradient-to-r from-warm-800/50 to-accent-800/50 border border-warm-600/30'
+              : 'bg-gradient-to-r from-warm-100 to-accent-100'
               }`}>
               <Star className={`w-5 h-5 mr-2 transition-colors duration-300 ${isDarkMode ? 'text-warm-400' : 'text-warm-500'
                 }`} />
@@ -610,8 +610,8 @@ function App() {
               {testimonials.map((testimonial, index) => (
                 <div key={index} className="w-full flex-shrink-0 px-4">
                   <div className={`backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border relative overflow-hidden transition-colors duration-300 ${isDarkMode
-                      ? 'bg-dark-200/80 border-dark-400/50'
-                      : 'bg-white/80 border-white/50'
+                    ? 'bg-dark-200/80 border-dark-400/50'
+                    : 'bg-white/80 border-white/50'
                     }`}>
                     <div className={`absolute top-6 left-6 text-6xl font-serif transition-colors duration-300 ${isDarkMode ? 'text-primary-400/30' : 'text-primary-200'
                       }`}>"</div>
@@ -643,8 +643,8 @@ function App() {
                     </div>
 
                     <div className={`absolute bottom-0 right-0 w-32 h-32 rounded-full transform translate-x-16 translate-y-16 transition-colors duration-300 ${isDarkMode
-                        ? 'bg-gradient-to-tl from-primary-600/20 to-secondary-600/20'
-                        : 'bg-gradient-to-tl from-warm-100 to-primary-100 opacity-50'
+                      ? 'bg-gradient-to-tl from-primary-600/20 to-secondary-600/20'
+                      : 'bg-gradient-to-tl from-warm-100 to-primary-100 opacity-50'
                       }`}></div>
                   </div>
                 </div>
@@ -657,10 +657,10 @@ function App() {
                   key={index}
                   onClick={() => setCurrentTestimonial(index)}
                   className={`w-3 h-3 rounded-full transition-all duration-300 ${index === currentTestimonial
-                      ? 'bg-primary-500 scale-125'
-                      : isDarkMode
-                        ? 'bg-dark-500 hover:bg-primary-400'
-                        : 'bg-neutral-300 hover:bg-primary-400'
+                    ? 'bg-primary-500 scale-125'
+                    : isDarkMode
+                      ? 'bg-dark-500 hover:bg-primary-400'
+                      : 'bg-neutral-300 hover:bg-primary-400'
                     }`}
                 />
               ))}
@@ -750,8 +750,8 @@ function App() {
           </div>
 
           <div className={`rounded-3xl p-8 md:p-12 transition-colors duration-300 ${isDarkMode
-              ? 'bg-gradient-to-br from-dark-200 to-dark-300 border border-dark-400'
-              : 'bg-gradient-to-br from-warm-50 to-primary-50'
+            ? 'bg-gradient-to-br from-dark-200 to-dark-300 border border-dark-400'
+            : 'bg-gradient-to-br from-warm-50 to-primary-50'
             }`}>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
@@ -768,8 +768,8 @@ function App() {
                     onChange={handleInputChange}
                     required
                     className={`w-full px-4 py-3 rounded-lg border focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors ${isDarkMode
-                        ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
-                        : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
+                      ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
+                      : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
                       }`}
                     placeholder="Enter your full name"
                   />
@@ -787,8 +787,8 @@ function App() {
                     onChange={handleInputChange}
                     required
                     className={`w-full px-4 py-3 rounded-lg border focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors ${isDarkMode
-                        ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
-                        : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
+                      ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
+                      : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
                       }`}
                     placeholder="Enter your email address"
                   />
@@ -807,8 +807,8 @@ function App() {
                   value={formData.company}
                   onChange={handleInputChange}
                   className={`w-full px-4 py-3 rounded-lg border focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors ${isDarkMode
-                      ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
-                      : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
+                    ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
+                    : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
                     }`}
                   placeholder="Enter your company name"
                 />
@@ -827,8 +827,8 @@ function App() {
                   required
                   rows={5}
                   className={`w-full px-4 py-3 rounded-lg border focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors resize-none ${isDarkMode
-                      ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
-                      : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
+                    ? 'border-dark-400 bg-dark-200 text-white placeholder-dark-600 focus:bg-dark-100'
+                    : 'border-warm-200 bg-white text-neutral-900 placeholder-neutral-500'
                     }`}
                   placeholder="Tell us about your global workforce needs..."
                 />
