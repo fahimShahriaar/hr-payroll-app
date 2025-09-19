@@ -92,7 +92,7 @@ function App() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Globe className="w-8 h-8 text-primary-600 mr-3" />
-              <span className="text-xl font-bold text-neutral-900">GlobalHR</span>
+              <span className="text-xl font-bold text-neutral-700">GlobalHR</span>
             </div>
 
             {/* Desktop Navigation */}
@@ -146,7 +146,7 @@ function App() {
       <section className="bg-gradient-to-br from-primary-50 to-secondary-50 min-h-[95vh] flex flex-col justify-center relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-900 mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-700 mb-6 leading-tight">
               Simplify Global HR &amp;
               <span className="text-gradient-primary"> Remote Hiring</span>
             </h1>
@@ -174,7 +174,7 @@ function App() {
                   className="flex items-center bg-white/80 rounded-xl shadow border border-neutral-100 px-5 py-3 gap-3 min-w-[180px] hover:shadow-md transition-all"
                 >
                   {feature.icon}
-                  <span className="text-base font-medium text-neutral-800">{feature.label}</span>
+                  <span className="text-base font-medium text-neutral-700">{feature.label}</span>
                 </div>
               ))}
             </div>
@@ -196,7 +196,7 @@ function App() {
       <section id="services" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-700 mb-4">
               Three Ways We Power Your Global Team
             </h2>
             <p className="text-xl text-neutral-600 max-w-3xl mx-auto">
@@ -214,7 +214,7 @@ function App() {
                 <div className="mb-6 group-hover:scale-110 transition-transform duration-300">
                   {service.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-neutral-900 mb-4">{service.title}</h3>
+                <h3 className="text-2xl font-bold text-neutral-700 mb-4">{service.title}</h3>
                 <p className="text-neutral-600 mb-6 leading-relaxed">{service.description}</p>
                 <div className="space-y-3">
                   {service.benefits.map((benefit, idx) => (
@@ -234,7 +234,7 @@ function App() {
       <section className="py-20 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-700 mb-4">
               Trusted by Growing Companies Worldwide
             </h2>
             <p className="text-xl text-neutral-600">
@@ -249,7 +249,7 @@ function App() {
                   <div className="text-4xl sm:text-5xl font-bold text-gradient-primary mb-2 group-hover:scale-110 transition-transform duration-300">
                     {stat.number}
                   </div>
-                  <div className="text-xl font-semibold text-neutral-900 mb-1">{stat.label}</div>
+                  <div className="text-xl font-semibold text-neutral-700 mb-1">{stat.label}</div>
                   <div className="text-neutral-600">{stat.subtitle}</div>
                 </div>
               </div>
@@ -262,7 +262,7 @@ function App() {
       <section id="contact" className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-900 mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-neutral-700 mb-4">
               Ready to Transform Your Global Workforce?
             </h2>
             <p className="text-xl text-neutral-600">
